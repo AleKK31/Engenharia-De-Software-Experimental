@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.DS_Store
+
+# Generated pipeline outputs
+output/
+
+# Raw MSR'20 dataset (Gonzalez et al. 2020) — too large for git, obtain separately
+data-MLverse-MSR20/
